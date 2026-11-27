@@ -228,4 +228,12 @@
 {"id":220,"descripcion":"Zest Manzanilla y Jengibre 90gr","precio":11,"departamento":"Jabón Corporal","imagen":"img/220.jpg"},
 {"id":221,"descripcion":"Zest Neutro Micelar Antibacterial 90 g","precio":11,"departamento":"Jabón Corporal","imagen":"img/221.jpg"},
 {"id":237,"descripcion":"Zest Neutro Micelar Antibacterial paq. 5 x 90 g","precio":50,"departamento":"Jabón Corporal","imagen":"img/237.jpg"},
-{"id":308,"descripcion":"Galletas Granvita Hojuelitas de avena integral con almendras y canela 112 g","precio":19,"departamento":"Galletas","imagen":"img/308.jpg"}]
+{"id":308,"descripcion":"Galletas Granvita Hojuelitas de avena integral con almendras y canela 112 g","precio":19,"departamento":"Galletas","imagen":"img/308.jpg"}
+{"descripcion":"Nutrioli Pasta Fusilli hecha con brócoli, tomate y zanahoria 200g","precio":11,"departamento":"Pastas","id":309,"imagen":"img/309.jpg"},
+{"descripcion":"Nutrioli Sopa de Codo hecha con brócoli, tomate y zanahoria 200 g","precio":11,"departamento":"Pastas","id":310,"imagen":"img/310.jpg"},
+{"descripcion":"Regio Just 1 Papel Higiénico, Con Hojas Cuádruples 50% Mas Gruesas, Centro Suave, 12 Rollos","precio":115,"departamento":"Papel Higienico","id":311,"imagen":"img/311.jpg"},
+{"descripcion":"Chocolate Abuelita Nestlé Professional en Polvo 1KG","precio":140,"departamento":"Comida","id":312,"imagen":"img/312.jpg"},
+{"descripcion":"Kleenex Cottonelle Elegance Black Velvet, Papel Higiénico, Extra Largo, Color Negro, 6 rollos con 300 Hojas Dobles C/U","precio":72,"departamento":"Papel Higienico","id":313,"imagen":"img/313.jpg"},
+{"descripcion":"Gamesa Crackets 348 g","precio":45,"departamento":"Galletas","id":314,"imagen":"img/314.jpg"},
+{"descripcion":"Glade Aromatizante para Hogar Automático Hawaiian Breeze, Aparato 270ml","precio":120,"departamento":"Desodorante","id":315,"imagen":"img/315.jpg"},
+{"descripcion":"Windex Limpiador de Vidrios Atomizador 640 ml","precio":46,"departamento":"Limpieza","id":316,"imagen":"img/316.jpg"}]
